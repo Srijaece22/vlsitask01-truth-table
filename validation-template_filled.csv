@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: reset=0 enable=1 input_a=1 input_b=1 (row T08),1,1,PASS,test_log.txt (output of verify_logic.py)
+T02,"Missing input: synthetic row, reset=0 enable=1 input_a=1 input_b=<blank>",INVALID (missing input),INVALID (missing input),PASS,test_log.txt (output of verify_logic.py)
+T03,"Constraint violation: synthetic row, input_a=2 (only 0/1 allowed)",INVALID (value not 0/1),INVALID (value not 0/1),PASS,test_log.txt (output of verify_logic.py)
